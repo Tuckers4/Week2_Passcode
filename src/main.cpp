@@ -27,4 +27,20 @@ int main() {
     b5.mode(PullDown);
     b6.mode(PullDown);
 
+    //Warning mode
+        int warningCounter = 0;
+    while (true) {
+        led1 = !led1;
+        ThisThread::sleep_for(BLINKING_RATE);
+        warningCounter++;
+        if (warningCounter == 30) {
+            led1 = 0;
+            break;
+        }
+    }
+
+
+
+
+
 }
